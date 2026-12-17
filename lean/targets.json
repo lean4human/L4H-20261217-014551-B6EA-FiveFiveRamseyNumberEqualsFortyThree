@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-014551-B6EA-FiveFiveRamseyNumberEqualsFortyThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b12f99a704faf91ad4242d2b7f7e9288d64bf63d8b8041072e7142fdd30bcc7c",
+      "source": {
+        "revision": "189e2ef7892a377deb20da0bb07db34f62c1718a",
+        "path": "README.md",
+        "sha256": "03f9eefd66d976dd998c4c2a326ad01999aad7677b93b94c7474391c8035c550",
+        "authors": [
+          "Brendan D. McKay",
+          "Stanisław P. Radziszowski",
+          "Geoffrey Exoo"
+        ],
+        "locator": "Section 4, Conjecture 2, p. 10 of the author-hosted PDF. The preceding sentence names Geoffrey Exoo as a co-proposer.",
+        "prior_credit": "Geoffrey Exoo established the lower bound in 1989. Vigleik Angeltveit and Brendan D. McKay proved the upper bound of forty-six, published in 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "McKay, Radziszowski and Exoo conjecture that $R(5,5)=43$. In other words, 43 is the least number of vertices such that every simple graph on that many vertices contains a clique of size 5 or an independent set of size 5.",
+          "title": "The Five-Five Ramsey Number Equals Forty-Three",
+          "value": "The conjecture asks whether every graph on forty-three vertices has the required homogeneous set. Exoo's construction on forty-two vertices supplies the other side of the equality."
+        },
+        "zh": {
+          "statement": "McKay、Radziszowski 与 Exoo 猜想 $R(5,5)=43$。也就是说，43 是满足下述性质的最小顶点数。任意具有该顶点数的简单图都包含大小为 5 的团或大小为 5 的独立集。",
+          "title": "五五拉姆齐数等于四十三的猜想",
+          "value": "猜想要求判定四十三顶点的每张图是否都有所需的同质集。Exoo 在四十二顶点上的构造给出了等式的另一侧。"
+        }
+      }
+    }
+  }
 }
